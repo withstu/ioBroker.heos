@@ -10,6 +10,6 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "node-ssdp": "^4.0.1"
+    "node-ssdp": "^6.0.0"
   }
 }
