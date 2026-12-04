@@ -31,7 +31,7 @@
     "axios": "^1.21.1",
     "fast-xml-parser": "^5.12.0",
     "html-entities": "^2.6.0",
-    "node-ssdp": "^4.0.1",
+    "node-ssdp": "^6.0.0",
     "node-vibrant": "^4.0.4"
   },
   "devDependencies": {
